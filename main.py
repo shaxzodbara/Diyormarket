@@ -32,10 +32,10 @@ from admin import router as admin_router
 # SETTINGS
 # ==========================
 
-BOT_TOKEN = "8722198857:AAHchSZR1iuyWYfU0Xr12dASCdzd_7uK47M"
+BOT_TOKEN = "7138748084:AAEzpQtIqU4HQnQ6CQmvx1_L7Me0EZMPFho"
 
 
-ADMIN_CHAT_ID = 5220595743
+ADMIN_CHAT_ID = 6748881226
 
 
 
