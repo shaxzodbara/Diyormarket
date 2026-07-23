@@ -27,7 +27,7 @@ router = Router()
 
 
 
-ADMIN_ID = 6748881226
+ADMIN_ID = 5220595743
 
 
 
