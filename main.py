@@ -35,7 +35,7 @@ from admin import router as admin_router
 BOT_TOKEN = "8722198857:AAHchSZR1iuyWYfU0Xr12dASCdzd_7uK47M"
 
 
-ADMIN_CHAT_ID = 6748881226
+ADMIN_CHAT_ID = 5220595743
 
 
 
